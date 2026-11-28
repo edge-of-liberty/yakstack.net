@@ -1,0 +1,53 @@
+# YakStack LLC
+
+> YakStack LLC provides collaborative, part-time IT consulting for small and mid-sized businesses. Clients receive the combined expertise of an experienced project manager and a hands-on systems engineer, working together as one team at a single hourly rate.
+
+Official website: https://yakstack.net/
+
+Tagline: Shaving yaks so you don't have to.
+
+## What Makes YakStack Different
+
+YakStack offers the experience and complementary skills of two technical professionals without requiring clients to hire two full-time employees or pay for two separately billed consultants.
+
+The team combines seasoned project management, technical planning, communication, and documentation with modern systems engineering, implementation, and troubleshooting.
+
+Both professionals collaborate through a shared workflow. They investigate problems, challenge assumptions, recommend practical solutions, and document their work.
+
+YakStack is not a lone consultant working independently or a contractor who simply follows instructions without considering the consequences.
+
+## Technical Services
+
+- Data migrations, conversions, transformation, and validation
+- API development support, troubleshooting, and systems integration
+- Workflow automation and custom scripting
+- AWS and cloud infrastructure troubleshooting
+- Security, compliance, and SOC 2 readiness support
+- Legacy system maintenance and modernization
+- Production troubleshooting and complex technical problem solving
+- Technical project management and documentation
+
+## Who YakStack Serves
+
+Small and mid-sized businesses that need experienced technical help but do not need or cannot justify additional full-time technical headcount.
+
+Typical engagements include difficult data migrations, integrating incompatible systems, automating repetitive processes, resolving persistent technical issues, and improving existing infrastructure.
+
+## Engagement Options
+
+YakStack supports both defined technical projects and ongoing consulting or support relationships.
+
+Clients can engage the team for part-time assistance without committing to full-time staffing.
+
+## Contact and Consultations
+
+- [YakStack Website](https://yakstack.net/)
+- [Contact YakStack](https://yakstack.net/contact/)
+
+Prospective clients can describe their technical needs through the contact form or arrange a paid technical consultation through the website.
+
+## Business Identity
+
+Business name: YakStack LLC
+
+Service delivery: Remote technical consulting and project-based collaboration.
