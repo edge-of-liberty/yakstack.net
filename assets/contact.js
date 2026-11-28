@@ -18,7 +18,7 @@
    const r=await fetch(API+'/v1/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(20000)});
    const data=await r.json();
    if(!r.ok||data.accepted!==true){const messages={invalid_inquiry:'Please check your required fields and email address.',form_expired:'The form expired or was submitted too quickly. Please try again.',too_many_requests:'Too many inquiries have been submitted. Please try again later.'};throw Error(messages[data.error]||'We could not send your inquiry. Please try again later.');}
-   token=null;show('Thank you—your inquiry has been sent for review. We’ll respond using the email address you provided. No appointment or payment was created.');
+   token=null;show('Thank you—our email service accepted your inquiry for delivery. We’ll respond after it reaches our inbox and we review it. No appointment or payment was created.');
   }catch(e){token=null;show((e.name==='TimeoutError'||e.name==='TypeError'?'We could not confirm delivery. Your entries are still here; please avoid immediately resending.':e.message)+' Your entries have been kept.',true);retry.hidden=false;}
  });
  setup();

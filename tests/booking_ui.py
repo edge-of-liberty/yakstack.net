@@ -84,7 +84,7 @@ try:
             page.locator('#retry-form').wait_for(state='visible')
             assert page.locator('#company').input_value()=='Example company'
             page.locator('#retry-form').click();page.locator('#send-inquiry').click()
-            page.wait_for_function("document.getElementById('contact-status').textContent.includes('sent for review')")
+            page.wait_for_function("document.getElementById('contact-status').textContent.includes('accepted your inquiry for delivery')")
             assert page.locator('#send-inquiry').is_disabled()
             assert page.locator('a[href^="mailto:"]').count()==0
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
